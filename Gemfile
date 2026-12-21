@@ -18,6 +18,6 @@ group :development do
   gem 'rspec', '~> 3.13.2'
   gem 'rubocop', '~> 1.90.0'
   gem 'rubocop-rspec', '~> 3.10.2'
-  gem 'webmock', '~> 5.1.0'
+  gem 'webmock', '~> 5.1.1'
   gem 'yard', '~> 0.9.47'
 end
